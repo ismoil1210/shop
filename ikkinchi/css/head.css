@@ -1,0 +1,88 @@
+.head-trafalag{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-top: 51px;
+}
+ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 64px;
+}
+.li-in{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 11px;
+    opacity: 0.5;
+}
+.li-in-li{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 11px;
+    color:rgb(109, 30, 8);
+}
+.head-trafalag-btn{
+    border: 3px hsla(13, 88%, 50%, 1) solid;
+    border-radius: 20px;
+    background-color: white;
+    color: rgb(109, 30, 8);
+    width: 219px;
+    height: 63px;
+    font-size: 20px;
+}
+.head-bottom{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 51px;
+}
+.head-bottom-div{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
+.head-bottom-div-korzinka{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+    color: rgb(26, 82, 196);
+    font-size: 25px;
+}
+.head-bottom-div-input{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+
+}
+.head-bottom-div-inputcha{
+    color: white;
+    background-color: black;
+    border: none;
+    width: 386px;
+    height: 63px;
+    border-radius: 22px;
+    font-size: 24px;
+}
+.head-bottom-div-input-btn{
+    background-color:rgb(37, 33, 226);
+    color: white;
+    width: 116px;
+    height: 63px;
+    border-radius: 20px;
+    border: none;
+    font-size: 24px;
+}
+.head-bottom-div-foot{
+    color: rgb(26, 82, 196);
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 22px;
+}
